@@ -1,5 +1,5 @@
-#EXTM3U x-tvg-url="https://raw.githubusercontent.com/keem-piu/m3u/main/Tivikeem_Demo_EPG_21Gun.xml.gz" url-tvg="https://raw.githubusercontent.com/keem-piu/m3u/main/Tivikeem_Demo_EPG_21Gun.xml.gz" tvg-shift="0" refresh="3600"
-##### CANLI TV — 2000 KANAL / KURGUSAL EPG 21.12.2026–11.01.2027 #####
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/keem-piu/m3u/main/Tivikeem_Demo_EPG_21Gun.xml" url-tvg="https://raw.githubusercontent.com/keem-piu/m3u/main/Tivikeem_Demo_EPG_21Gun.xml" tvg-shift="0" refresh="3600"
+##### CANLI TV — 2000 KANAL / KURGUSAL EPG 22.12.2026–12.01.2027 #####
 # NOT: İlk 20 benzersiz canlı kanal kaynak dosyadan korunmuştur. Ek 1980 kanal kurgusal test kaydıdır; oynatma URL'leri test amacıyla mevcut açık akışlardan döndürülür.
 #EXTINF:-1 tvg-id="Kanali7.al" tvg-name="Kanali 7" tvg-logo="https://i.imgur.com/rL2v9pM.png" tvg-chno="1" tvg-country="AL" group-title="Canlı TV" tvg-type="live",Kanali 7
 https://fe.tring.al/delta/105/out/u/1200_1.m3u8
